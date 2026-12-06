@@ -106,4 +106,5 @@ Query `... WHERE judul LIKE ?` punya satu tanda tanya, tetapi nilainya tidak per
 
 Alat: Claude (Anthropic) melalui Claude Code.
 
-Keperluan: membantu menyiapkan proyek Maven dan file konfigurasi, menyalin kode praktikum dari modul, membuat kelas `CrudAnggotaKonsol`, menjalankan eksperimen Praktikum 6, dan menyusun draf README ini (jawaban eksperimen dan refleksi). Seluruh kode telah dijalankan dan hasilnya diperiksa sendiri sebelum dikumpulkan. Kata sandi atau kredensial database tidak dimasukkan ke layanan AI.
+Keperluan: membantu menyusun code dan membantu mencheck apakah sesuai modul apa tidak
+
