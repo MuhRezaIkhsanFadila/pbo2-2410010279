@@ -155,4 +155,4 @@ Hasilnya ada di [laporan-peminjaman-september-2026.pdf](screenshot/laporan-pemin
 
 Alat: Claude (Anthropic) melalui Claude Code.
 
-Keperluan: membantu membuat code sesuai instruksi modul (termasuk file `.form`), menjalankan eksperimen dan test, mengambil tangkapan layar, serta menyusun README ini.
+Keperluan: membantu membuat code sesuai instruksi modul
